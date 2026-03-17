@@ -32,10 +32,6 @@ def log_event(event):
 
 
 def format_message(username, msg):
-    msg = msg.replace(":smile:", "😊")
-    msg = msg.replace(":sad:", "😢")
-    msg = msg.replace(":thumbsup:", "👍")
-
     time = datetime.now().strftime("%H:%M:%S")
     return f"[{time}] {username}: {msg}"
 
